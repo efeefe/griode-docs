@@ -1464,7 +1464,7 @@ def build_kids_book_html() -> str:
       <li><strong>Conectar e desconectar Launchpads:</strong> o Griode detecta controladores automaticamente a cada 1 segundo (Launchpad Pro, MK2, S e Mini — inclusive vários simultâneos).</li>
       <li><strong>Salvamento automático:</strong> tudo o que a criança criar fica salvo em arquivos YAML na pasta <code>state/</code>. Para restaurar as configurações originais de fábrica, feche o Griode e apague os arquivos dentro de <code>state/</code> (mantendo o <code>README.md</code>).</li>
       <li><strong>Metrônomo silencioso:</strong> no Launchpad Pro, o botão lateral <code>Click</code> pisca em rosa em cada batida do tempo.</li>
-      <li><strong>Manual técnico completo (em inglês):</strong> veja <code>pdf/Griode-User-Manual.pdf</code>.</li>
+      <li><strong>Manual técnico completo (em português):</strong> veja <code>pdf/Griode-Manual-do-Usuario.pdf</code>.</li>
     </ul>
   </div>
 </section>
